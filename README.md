@@ -55,7 +55,7 @@ Expected Graduation: 2027
 
 ### My Skills
   
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,c,cpp,mysql,java,py,sklearn,figma)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=python,c,cpp,java,js,html,css,mysql,pytorch,sklearn,opencv,numpy,pandas,matlab,arduino,git,github,vscode,figma,photoshop)](https://skillicons.dev)
 
 ### 🤝 Let's Connect
 
