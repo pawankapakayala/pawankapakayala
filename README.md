@@ -41,22 +41,14 @@ My current interests include:
 | Embedded Systems   | ESP32-S3, ESP-IDF, Wi-Fi CSI          |
 | Tools              | Git, GitHub, VS Code, MATLAB          |
 
-### 🎓 Education
-
-**BS (Hons.) Computer Science**
-Sri Sathya Sai Institute of Higher Learning
-Expected Graduation: 2027
+[![My Skills](https://skillicons.dev/icons?i=python,c,cpp,java,js,html,css,mysql,pytorch,sklearn,opencv,matlab,arduino,git,github,vscode,figma,photoshop)](https://skillicons.dev)
 
 ### 📜 Certifications
 
 - Machine Learning with Python – IBM
 - Cyber Security and Privacy – IIT Madras
 - Professional Diploma in Project Management – MTF Institute
-
-### My Skills
   
-[![My Skills](https://skillicons.dev/icons?i=python,c,cpp,java,js,html,css,mysql,pytorch,sklearn,opencv,numpy,pandas,matlab,arduino,git,github,vscode,figma,photoshop)](https://skillicons.dev)
-
 ### 🤝 Let's Connect
 
 - LinkedIn: [Pawan Kapakayala](https://www.linkedin.com/in/pawan-kapakayala/)
